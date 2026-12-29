@@ -16,6 +16,7 @@
 | `scripts/build-manifest.ps1` | Проверка `server-files/`, расчёт SHA-256/размеров и сборка `manifest.json` |
 | `scripts/sync-launcher-release.ps1` | Получение последнего GitHub Release лаунчера и обновление `launcher-release.json` |
 | `.github/workflows/publish-manifest.yml` | Автоматическая сборка манифеста |
+| `.gitattributes` | Отключает преобразование переводов строк (CRLF/LF), чтобы SHA-256 и размер файлов совпадали с байтами, которые отдаёт `raw.githubusercontent.com` |
 
 ### Обновление серверных модов
 
@@ -33,6 +34,10 @@
 
 **Откат:** сделайте revert коммита с изменениями в `server-files/` (или верните файлы вручную и
 запушьте) — workflow пересоберёт манифест. Старые файлы по прежним commit SHA остаются доступны.
+
+Не удаляйте `.gitattributes` (правило `* -text`): без него git на Windows-раннере GitHub Actions может
+преобразовать LF в CRLF при checkout, и SHA-256/размер текстового файла в манифесте перестанут
+совпадать с байтами, которые отдаёт `raw.githubusercontent.com`.
 
 ### Обновление лаунчера
 

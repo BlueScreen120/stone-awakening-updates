@@ -1,3 +1,3 @@
-# Отключить преобразование переводов строк (CRLF/LF): SHA-256 и размер в manifest.json
-# должны совпадать с байтами, которые отдаёт raw.githubusercontent.com.<# >
+# Не преобразовывать переводы строк (CRLF/LF): SHA-256 и размер в manifest.json
+# должны совпадать с байтами, которые отдаёт raw.githubusercontent.com.
 * -text
