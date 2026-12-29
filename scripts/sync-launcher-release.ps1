@@ -15,7 +15,7 @@
 
 [CmdletBinding()]
 param(
-    [string]$LauncherRepo = 'BlueScreen120/stone-awakening-launcher',
+    [string]$LauncherRepo = 'HonkyTonko/stone-awakening-launcher',
     [string]$Output = 'launcher-release.json'
 )
 

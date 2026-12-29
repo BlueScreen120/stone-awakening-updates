@@ -36,14 +36,14 @@ jobs:
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
-        run: ./scripts/sync-launcher-release.ps1 -LauncherRepo BlueScreen120/stone-awakening-launcher -Output launcher-release.json
+        run: ./scripts/sync-launcher-release.ps1 -LauncherRepo HonkyTonko/stone-awakening-launcher -Output launcher-release.json
 
       - name: Validate and rebuild manifest
         shell: pwsh
         run: >-
           ./scripts/build-manifest.ps1
           -FilesDir server-files
-          -Repo BlueScreen120/stone-awakening-updates
+          -Repo HonkyTonko/stone-awakening-updates
           -CommitSha "${{ github.sha }}"
           -LauncherReleaseFile launcher-release.json
           -Output manifest.json

@@ -2,9 +2,9 @@
 
 Публичный репозиторий обновлений лаунчера **StoneAwakening** (Minecraft 1.21.1 / NeoForge).
 
-- Исходники и релизы лаунчера: <https://github.com/BlueScreen120/stone-awakening-launcher>
+- Исходники и релизы лаунчера: <https://github.com/HonkyTonko/stone-awakening-launcher>
 - Манифест для лаунчера (только чтение):
-  <https://raw.githubusercontent.com/BlueScreen120/stone-awakening-updates/main/manifest.json>
+  <https://raw.githubusercontent.com/HonkyTonko/stone-awakening-updates/main/manifest.json>
 
 ## Как это работает
 
